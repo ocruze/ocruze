@@ -27,15 +27,15 @@ https://portfolio.arnestcruze.com
 ### Recent activity
 
 <!--RECENT_ACTIVITY:start-->
-1. 💪 Opened PR [#238](https://github.com/humblemuzzu/dumbtv/pull/238) in [humblemuzzu/dumbtv](https://github.com/humblemuzzu/dumbtv)
-2. 🔱 Forked [ocruze/dumbtv](https://github.com/ocruze/dumbtv) from [humblemuzzu/dumbtv](https://github.com/humblemuzzu/dumbtv)
-3. ⭐ Starred [humblemuzzu/dumbtv](https://github.com/humblemuzzu/dumbtv)
-4. 💪 Opened PR [#1342](https://github.com/IGNF/cartes.gouv.fr/pull/1342) in [IGNF/cartes.gouv.fr](https://github.com/IGNF/cartes.gouv.fr)
-5. 💪 Opened PR [#1339](https://github.com/IGNF/cartes.gouv.fr/pull/1339) in [IGNF/cartes.gouv.fr](https://github.com/IGNF/cartes.gouv.fr)
+1. ❌ Closed PR [#1187](https://github.com/IGNF/cartes.gouv.fr/pull/1187) in [IGNF/cartes.gouv.fr](https://github.com/IGNF/cartes.gouv.fr)
+2. ❌ Closed PR [#871](https://github.com/IGNF/cartes.gouv.fr/pull/871) in [IGNF/cartes.gouv.fr](https://github.com/IGNF/cartes.gouv.fr)
+3. 💪 Opened PR [#1349](https://github.com/IGNF/cartes.gouv.fr/pull/1349) in [IGNF/cartes.gouv.fr](https://github.com/IGNF/cartes.gouv.fr)
+4. 💪 Opened PR [#1348](https://github.com/IGNF/cartes.gouv.fr/pull/1348) in [IGNF/cartes.gouv.fr](https://github.com/IGNF/cartes.gouv.fr)
+5. 💪 Opened PR [#1347](https://github.com/IGNF/cartes.gouv.fr/pull/1347) in [IGNF/cartes.gouv.fr](https://github.com/IGNF/cartes.gouv.fr)
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Monday, November 30th, 2026, 7:18:56 AM
+Last Updated: Tuesday, December 1st, 2026, 3:13:47 PM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 [![](https://visitcount.itsvg.in/api?id=ocruze&label=Profile%20Views&pretty=false)](https://visitcount.itsvg.in)
