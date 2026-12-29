@@ -27,15 +27,15 @@ https://portfolio.arnestcruze.com
 ### Recent activity
 
 <!--RECENT_ACTIVITY:start-->
-1. 💪 Opened PR [#52](https://github.com/ocruze/pret-immo/pull/52) in [ocruze/pret-immo](https://github.com/ocruze/pret-immo)
-2. ✔️ Closed issue [#42](https://github.com/ocruze/pret-immo/issues/42) in [ocruze/pret-immo](https://github.com/ocruze/pret-immo)
-3. 💪 Opened PR [#51](https://github.com/ocruze/pret-immo/pull/51) in [ocruze/pret-immo](https://github.com/ocruze/pret-immo)
-4. ✔️ Closed issue [#40](https://github.com/ocruze/pret-immo/issues/40) in [ocruze/pret-immo](https://github.com/ocruze/pret-immo)
-5. 💪 Opened PR [#50](https://github.com/ocruze/pret-immo/pull/50) in [ocruze/pret-immo](https://github.com/ocruze/pret-immo)
+1. 💪 Opened PR [#1387](https://github.com/IGNF/cartes.gouv.fr/pull/1387) in [IGNF/cartes.gouv.fr](https://github.com/IGNF/cartes.gouv.fr)
+2. 💪 Opened PR [#52](https://github.com/ocruze/pret-immo/pull/52) in [ocruze/pret-immo](https://github.com/ocruze/pret-immo)
+3. ✔️ Closed issue [#42](https://github.com/ocruze/pret-immo/issues/42) in [ocruze/pret-immo](https://github.com/ocruze/pret-immo)
+4. 💪 Opened PR [#51](https://github.com/ocruze/pret-immo/pull/51) in [ocruze/pret-immo](https://github.com/ocruze/pret-immo)
+5. ✔️ Closed issue [#40](https://github.com/ocruze/pret-immo/issues/40) in [ocruze/pret-immo](https://github.com/ocruze/pret-immo)
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Monday, December 28th, 2026, 5:35:07 AM
+Last Updated: Tuesday, December 29th, 2026, 6:35:09 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 [![](https://visitcount.itsvg.in/api?id=ocruze&label=Profile%20Views&pretty=false)](https://visitcount.itsvg.in)
